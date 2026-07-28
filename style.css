@@ -1,0 +1,22 @@
+.button{
+    height: 2cm;
+    width: 2cm;
+    background-color: white;
+}
+
+#result{
+    height: 1.8cm;
+    width: 6cm;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5cm;
+}
+
+table{
+    background-color: blue;
+    
+}
